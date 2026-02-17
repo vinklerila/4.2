@@ -31,8 +31,8 @@ public abstract class Character {
         reactTo(book);
     }
 
-    public abstract void act();               // абстрактный метод (требование)
-    public abstract void reactTo(Book book);  // удобно для полиморфизма
+    public abstract void act();              
+    public abstract void reactTo(Book book);  
 
     @Override
     public String toString() {
@@ -52,3 +52,4 @@ public abstract class Character {
         return Objects.hash(getClass(), name, mood);
     }
 }
+
