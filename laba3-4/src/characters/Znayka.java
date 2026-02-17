@@ -59,7 +59,7 @@ public class Znayka extends Character {
 
     @Override
     public void reactTo(Book book) {
-        // Знайка обычно доволен своим трудом.
+        
         mood = Mood.PLEASED;
         speak("Я уверен, что книга отличная!");
     }
@@ -88,3 +88,4 @@ public class Znayka extends Character {
         return Objects.hash(super.hashCode(), confidence, reputation);
     }
 }
+
